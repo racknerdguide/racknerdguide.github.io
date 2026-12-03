@@ -1,0 +1,45 @@
+name: Deploy compiled site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout compiled files
+        uses: actions/checkout@v6
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Stage only tracked static files
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/pages"
+          git archive --format=tar HEAD -- . ':!.github' ':!.gitignore' | tar -xf - -C "$RUNNER_TEMP/pages"
+          test -f "$RUNNER_TEMP/pages/index.html"
+
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/pages
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

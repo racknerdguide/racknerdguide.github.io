@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://racknerdguide.github.io/sitemap.xml

@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RackNerd ctrl 面板有哪些功能？常用操作介绍 | RackNerd 指南</title><meta name="description" content="买好 VPS 后，可以从客户中心的对应服务进入 RackNerd ctrl。结合三张界面截图，认识服务器概览、电源管理、重装系统和 root 密码重置入口，弄清磁盘容量与占用的区别，以及哪些操作会中断服务或清除数据。"><meta name="keywords" content="RackNerd ctrl, RackNerd 控制面板, 重装系统, root 密码重置"><meta name="robots" content="index, follow"><link rel="canonical" href="https://racknerdguide.github.io/guides/racknerd-ctrl-panel/"><meta name="theme-color" content="#245de8"><meta property="og:title" content="RackNerd ctrl 面板有哪些功能？常用操作介绍 | RackNerd 指南"><meta property="og:description" content="买好 VPS 后，可以从客户中心的对应服务进入 RackNerd ctrl。结合三张界面截图，认识服务器概览、电源管理、重装系统和 root 密码重置入口，弄清磁盘容量与占用的区别，以及哪些操作会中断服务或清除数据。"><meta property="og:type" content="article"><meta property="og:site_name" content="RackNerd 指南"><meta property="og:locale" content="zh_CN"><meta property="og:url" content="https://racknerdguide.github.io/guides/racknerd-ctrl-panel/"><meta property="article:modified_time" content="2026-12-02T00:00:00Z"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="RackNerd ctrl 面板有哪些功能？常用操作介绍 | RackNerd 指南"><meta name="twitter:description" content="买好 VPS 后，可以从客户中心的对应服务进入 RackNerd ctrl。结合三张界面截图，认识服务器概览、电源管理、重装系统和 root 密码重置入口，弄清磁盘容量与占用的区别，以及哪些操作会中断服务或清除数据。"><link rel="stylesheet" href="/_astro/BaseLayout.DpHIZmbB.css"></head><body><a class="skip-link" href="#main">跳到主要内容</a><header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="RackNerd 指南首页"><span class="brand-mark" aria-hidden="true">R<span></span></span><span>RackNerd 指南<small>独立选购与使用指南</small></span></a><nav id="navigation" aria-label="主导航"><a href="/#why-racknerd">了解 RackNerd</a><a href="/plans/">套餐选购</a><a href="/guides/">使用指南</a><a class="nav-about" href="/about/">关于本站</a></nav><div class="header-actions"><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="button button-primary header-cta" aria-label="前往 RackNerd 官网（联盟链接）"><span class="cta-label-full">前往 RackNerd 官网</span><span class="cta-label-short">前往官网</span></a><button class="menu-toggle" aria-label="导航菜单" aria-controls="navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button></div></div></header><script type="module">var e=document.querySelector(`.menu-toggle`),t=document.getElementById(`navigation`),n=()=>{e?.setAttribute(`aria-expanded`,`false`),t?.classList.remove(`is-open`)};e?.addEventListener(`click`,()=>{let n=e.getAttribute(`aria-expanded`)!==`true`;e.setAttribute(`aria-expanded`,String(n)),t?.classList.toggle(`is-open`,n)}),t?.querySelectorAll(`a`).forEach(e=>e.addEventListener(`click`,n)),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e?.getAttribute(`aria-expanded`)===`true`&&(n(),e.focus())});</script><main id="main"><div class="container article-page"><div class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/guides/">使用指南</a><span>/</span>购买与上手</div><div class="article-grid"><article><span class="eyebrow">购买与上手</span><h1>RackNerd ctrl 面板有哪些功能？常用操作介绍</h1><div class="article-meta">2026-12-02 · 独立选购与使用指南</div><p class="article-lead">买好 VPS 后，可以从客户中心的对应服务进入 RackNerd ctrl。结合三张界面截图，认识服务器概览、电源管理、重装系统和 root 密码重置入口，弄清磁盘容量与占用的区别，以及哪些操作会中断服务或清除数据。</p><div class="prose"><p>RackNerd ctrl 是管理 VPS 的面板，可以查看服务器信息、控制开关机、重装系统和重置 root 密码。买好服务器后，要处理这些管理任务，就可以从客户中心找到对应服务，再进入 ctrl。</p>
+<p>我觉得新的 ctrl 功能更丰富，界面也更漂亮。常用管理入口集中在服务器页面里，找起来比较直观。不过，按钮放在一起，操作的影响却差别很大：查看信息、重启服务器和清空系统，需要分开理解。</p>
+<h2 id="从客户中心进入-ctrl-面板">从客户中心进入 ctrl 面板</h2>
+<p>进入 RackNerd 客户中心后，从 My Services 找到要管理的 VPS。你有多台服务器时，先核对对应服务，避免在另一台机器上执行操作。入口顺序是：</p>
+<ol>
+<li>打开客户中心的 My Services。</li>
+<li>点击要管理的那项服务。</li>
+<li>找到该服务的 ctrl 入口，进入面板。</li>
+</ol>
+<p>客户中心用于处理账户、服务和账单事务，ctrl 则负责 VPS 本身的管理。进入 ctrl 也不等于已经通过 SSH 登录了 Linux：安装软件、编辑配置等系统内操作，通常还要在服务器终端里完成。</p>
+<p>需要先找到商家入口时，可以前往 RackNerd 官网，再进入客户中心，按上面的顺序找到自己的服务。</p>
+<aside class="offer-card offer-card-wide" data-offer-card="racknerd/home" aria-label="寻找适合你的小型服务器推荐信息">
+    <div class="offer-card-top"><span class="offer-label">按用途选择</span><span class="offer-brand">racknerd</span></div>
+    <div class="offer-card-main"><div class="offer-card-copy"><p class="offer-title">寻找适合你的小型服务器</p><p class="offer-description">先核对配置、预算与访问需求，再决定是否购买。</p></div></div>
+    <div class="offer-card-bottom"><div class="offer-conditions"><span>配置与费用以商家页面为准</span></div><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="offer-action">前往 RackNerd 官网<span aria-hidden="true">↗</span></a></div>
+    <p class="offer-affiliation">前往商家页面 · 含联盟推广链接</p>
+  </aside>
+<h2 id="服务器概览里能看到什么">服务器概览里能看到什么</h2>
+<p>RackNerd ctrl 的服务器概览里，可以先确认状态、位置和操作系统，再看内存、磁盘及流量信息。这些项目帮助你识别正在管理哪台机器，也能避免把系统版本、资源配额和实际使用量混在一起。</p>
+<p><img src="/images/guides/racknerd-ctrl-panel/ctrl-overview-user-provided.png" alt="RackNerd ctrl 服务器概览，显示状态、资源信息及常用管理入口"></p>
+<p>截图里的示例机器位于 San Jose，状态为 Online，系统显示 Ubuntu 24.04 64 Bit，内存为 1GB、磁盘为 25GB，流量额度为 2,000GB。这是截图中这台机器的信息，不能据此判断你购买的套餐配置。</p>
+<p>其中，25GB 是磁盘容量，不能当作已经使用了 25GB。截图里的 Disk Usage 提示无法自动检测占用，并建议通过 SSH 运行 <code>df -h</code> 查看。如果你想知道还能存多少文件，需要看系统里的实际空间使用情况。</p>
+<p>页面还可以识别到 One-Click Apps、Reconfigure Network、Upgrade 和 Rescue Mode 等入口，它们与电源、Console/VNC、Reinstall、Reset Root Pass 一起出现在管理区域。</p>
+<p>具体操作前，还要阅读对应页面的说明。</p>
+<h2 id="重启和关机按钮有什么区别">重启和关机按钮有什么区别</h2>
+<p>电源管理中有 Reboot、Shutdown、Boot 和 Power Off 四个入口。它们对应不同任务，不能都理解为“重新启动”。按这些名称通常表达的含义，可以这样区分：</p>
+<ul>
+<li><strong>Reboot</strong>：重启服务器。</li>
+<li><strong>Shutdown</strong>：请求系统关机。</li>
+<li><strong>Boot</strong>：启动已关机的服务器。</li>
+<li><strong>Power Off</strong>：强制关闭电源。</li>
+</ul>
+<p>有序关机会给系统和程序结束任务的机会，强制断电则可能打断尚未写完的数据。因此，能正常关机时，应优先让系统有序退出。这里解释的是电源操作的通用区别，执行时仍要看面板给出的具体提示。</p>
+<p>重启或关机都会打断正在运行的服务，SSH 连接也会中断。正在传文件、写数据库或运行后台任务时，先确认能否暂停；网站打不开也不一定需要整台重启，原因可能在网站程序或网络配置里。</p>
+<p>同一区域的 Console/VNC 是控制台入口，供你查看或操作系统控制台。它与电源按钮的用途不同，也与日常 SSH 连接有区别；打开控制台本身，并不代表系统内的问题已经得到修复。</p>
+<h2 id="用-reinstall-重新安装系统">用 Reinstall 重新安装系统</h2>
+<p>想换一套系统，或决定清空当前环境重新开始时，可以找到 Reinstall 入口。重装会替换现有系统环境，原来安装的应用、配置和文件也会受到影响，所以它与保留原系统的重启有本质区别。</p>
+<blockquote>
+<p>重装页面明确警告：操作会永久清除这台虚拟服务器的所有数据，包括系统、应用和文件，且无法撤销。继续前应先备份。</p>
+</blockquote>
+<p><img src="/images/guides/racknerd-ctrl-panel/ctrl-reinstall-top-user-provided.png" alt="RackNerd ctrl 重装页面的数据清除警告与部分系统选项"></p>
+<p>重装页面可以选择要安装的系统。截图上部有 AlmaLinux 10、8、9 的 64 位选项，也有已标注结束生命周期的 CentOS 7；这只是页面的一部分，不能当作完整镜像清单，更不应因为旧系统仍列在页面上就直接选择它。</p>
+<p>重装前要把需要保留的数据备份到这台 VPS 之外，并确认备份可以使用。只把文件复制到同一台机器的另一个目录，仍然处于本次清除范围内。真正准备好重新部署项目，再按页面说明选择系统并继续。</p>
+<h2 id="用-reset-root-pass-重置系统密码">用 Reset Root Pass 重置系统密码</h2>
+<p>忘记 Linux 的 root 密码时，可以找到 Reset Root Pass。root 是系统里的管理员账户，这个入口处理的是服务器系统密码；忘记客户中心或面板的登录密码，需要分别处理对应账户。</p>
+<p><img src="/images/guides/racknerd-ctrl-panel/ctrl-reset-root-password-user-provided.png" alt="RackNerd ctrl root 密码重置页面，说明短暂关机、随机密码和可能失败的条件"></p>
+<p>打开后的 Reset Root Password 页面说明，面板会尽力尝试重置 root 密码，应用更改时服务器会短暂关机，并自动生成新的随机密码。页面有同名的执行按钮，以及 Back to Manage 返回入口；先阅读说明，再决定是否执行。</p>
+<p>这次短暂关机也会影响正在运行的服务。页面还说明，如果无法识别操作系统或磁盘布局，重置可能失败，所以不能把它理解为一定能恢复登录的办法。执行后的结果应以页面反馈为准。</p>
+<h2 id="按管理任务选择对应功能">按管理任务选择对应功能</h2>
+<p>查看机器信息时，先看概览；要让现有系统重新启动，找 Reboot；决定清空环境重新安装，才进入 Reinstall。忘记系统 root 密码时，再判断 Reset Root Pass 是否适合当前问题。</p>
+<p>你可以先从客户中心进入自己的服务，对照这些名称找到所需入口。涉及关机、密码重置或重装时，先确认正在运行的任务能否中断，以及需要保留的数据是否已有备份，再继续操作。</p>
+<aside class="offer-card offer-card-wide" data-offer-card="racknerd/home" aria-label="寻找适合你的小型服务器推荐信息">
+    <div class="offer-card-top"><span class="offer-label">按用途选择</span><span class="offer-brand">racknerd</span></div>
+    <div class="offer-card-main"><div class="offer-card-copy"><p class="offer-title">寻找适合你的小型服务器</p><p class="offer-description">先核对配置、预算与访问需求，再决定是否购买。</p></div></div>
+    <div class="offer-card-bottom"><div class="offer-conditions"><span>配置与费用以商家页面为准</span></div><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="offer-action">前往 RackNerd 官网<span aria-hidden="true">↗</span></a></div>
+    <p class="offer-affiliation">前往商家页面 · 含联盟推广链接</p>
+  </aside>
+<h2 id="常见问题">常见问题</h2>
+<h3 id="显示-online-就代表网站能访问吗">显示 Online 就代表网站能访问吗？</h3>
+<p>Online 反映的是服务器的运行状态。网站能否访问，还涉及网站程序是否启动、端口是否开放、域名是否解析正确等条件，服务器运行着也可能出现网站打不开的情况。</p>
+<p>因此，看到 Online 后，应继续区分是整台服务器连接不上，还是只有某个网站或应用异常。只凭状态标签，不能认定网站服务已经正常，也不能据此判断某条网络线路的访问效果。</p>
+<h3 id="bandwidth-显示的是网速还是流量">Bandwidth 显示的是网速还是流量？</h3>
+<p>截图中以 GB 表示的额度与已用量，用来理解流量配额和消耗。2,000GB 这类容量数值不能当成实时网速，更不能据此算出你当前下载文件能达到多快。</p>
+<p>网速描述的是单位时间传输了多少数据，流量描述的是累计传输了多少数据。查看面板时，要把这两种含义分开；需要判断当前传输速度时，还要看实际连接和传输过程中的速度表现。</p>
+<h3 id="consolevnc-和-ssh-有什么区别">Console/VNC 和 SSH 有什么区别？</h3>
+<p>SSH 是通过网络连接服务器里的 SSH 服务，登录后在终端中执行命令。Console/VNC 则提供查看和操作系统控制台的入口，两者进入系统的方式不同。</p>
+<p>SSH 连不上时，控制台可以帮助查看系统画面或启动提示，作为判断问题的另一个入口。但系统本身仍可能需要登录凭据，能打开控制台也不等于能绕过系统认证，或自动解决故障。</p>
+<h3 id="重置-root-密码能解决所有-ssh-登录问题吗">重置 root 密码能解决所有 SSH 登录问题吗？</h3>
+<p>不能。SSH 登录失败可能与密码有关，也可能是连接地址、端口、防火墙、SSH 服务或认证方式的问题。使用密钥登录的环境中，改了 root 密码也不代表原来的连接条件随之改变。</p>
+<p>可以先区分“连不上服务”和“已经连接但认证失败”：前者不应直接归因于密码，后者才需要继续核对账户和认证方式。而且面板的密码重置本身也可能失败，不能只看到有这个按钮就把它当成通用修复工具。</p>
+<h3 id="rdns-不能自助设置怎么办">rDNS 不能自助设置怎么办？</h3>
+<p>rDNS 是反向解析，用来把 IP 地址对应到主机名；它与把域名指向 IP 的常见网站 DNS 记录方向不同。要让网站域名指向 VPS，通常应处理域名的解析记录，不能用设置 rDNS 来替代。</p>
+<p>我了解到的情况是，部分 IP 段不能在面板里自助配置 rDNS，需要通过工单请客服手动配置。这不代表所有 IP 都有相同限制；遇到无法自助设置的情况，可以说明要配置的 IP 和目标主机名，请客服协助处理。</p></div><p class="disclosure-note">本站是独立指南，商家入口包含联盟推广链接；符合商家归因条件的购买可能为本站带来佣金。<a href="/disclosure/">了解推荐与资料说明</a></p></article><aside class="article-toc" aria-label="文章目录"><strong>这篇指南</strong><a href="#从客户中心进入-ctrl-面板">从客户中心进入 ctrl 面板</a><a href="#服务器概览里能看到什么">服务器概览里能看到什么</a><a href="#重启和关机按钮有什么区别">重启和关机按钮有什么区别</a><a href="#用-reinstall-重新安装系统">用 Reinstall 重新安装系统</a><a href="#用-reset-root-pass-重置系统密码">用 Reset Root Pass 重置系统密码</a><a href="#按管理任务选择对应功能">按管理任务选择对应功能</a><a href="#常见问题">常见问题</a></aside></div></div></main><footer class="site-footer"><div class="container footer-top"><div><a class="footer-brand" href="/">RackNerd 指南<span class="tiny-label">独立指南</span></a><p>把配置、条件与取舍讲清楚。<br>帮助你选择，也帮助你真正用起来。</p></div><nav aria-label="页脚导航"><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home">RackNerd 官方网站</a><a href="/about/">关于本站</a><a href="/disclosure/">联盟关系说明</a><a href="/privacy/">隐私说明</a></nav></div><div class="container footer-bottom"><span>© 2026 RackNerd 指南</span><span>本站与 RackNerd 官方无隶属关系。</span></div></footer></body></html>

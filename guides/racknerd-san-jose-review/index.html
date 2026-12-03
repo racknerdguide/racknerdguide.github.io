@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RackNerd 圣何塞历史测评 | RackNerd 指南</title><meta name="description" content="中午全国平均延迟189ms，晚高峰观察约220ms。这份RackNerd圣何塞历史测评结合2026年1月的单机性能、普通回程线路、异地测速与IP检测，说明哪些结果可供选购参考，以及哪些条件需要按实际使用重新验证。"><meta name="keywords" content="RackNerd 圣何塞测评, RackNerd 历史测评, RackNerd 回程线路"><meta name="robots" content="index, follow"><link rel="canonical" href="https://racknerdguide.github.io/guides/racknerd-san-jose-review/"><meta name="theme-color" content="#245de8"><meta property="og:title" content="RackNerd 圣何塞历史测评 | RackNerd 指南"><meta property="og:description" content="中午全国平均延迟189ms，晚高峰观察约220ms。这份RackNerd圣何塞历史测评结合2026年1月的单机性能、普通回程线路、异地测速与IP检测，说明哪些结果可供选购参考，以及哪些条件需要按实际使用重新验证。"><meta property="og:type" content="article"><meta property="og:site_name" content="RackNerd 指南"><meta property="og:locale" content="zh_CN"><meta property="og:url" content="https://racknerdguide.github.io/guides/racknerd-san-jose-review/"><meta property="article:modified_time" content="2026-12-02T00:00:00Z"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="RackNerd 圣何塞历史测评 | RackNerd 指南"><meta name="twitter:description" content="中午全国平均延迟189ms，晚高峰观察约220ms。这份RackNerd圣何塞历史测评结合2026年1月的单机性能、普通回程线路、异地测速与IP检测，说明哪些结果可供选购参考，以及哪些条件需要按实际使用重新验证。"><link rel="stylesheet" href="/_astro/BaseLayout.DpHIZmbB.css"></head><body><a class="skip-link" href="#main">跳到主要内容</a><header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="RackNerd 指南首页"><span class="brand-mark" aria-hidden="true">R<span></span></span><span>RackNerd 指南<small>独立选购与使用指南</small></span></a><nav id="navigation" aria-label="主导航"><a href="/#why-racknerd">了解 RackNerd</a><a href="/plans/">套餐选购</a><a href="/guides/">使用指南</a><a class="nav-about" href="/about/">关于本站</a></nav><div class="header-actions"><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="button button-primary header-cta" aria-label="前往 RackNerd 官网（联盟链接）"><span class="cta-label-full">前往 RackNerd 官网</span><span class="cta-label-short">前往官网</span></a><button class="menu-toggle" aria-label="导航菜单" aria-controls="navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button></div></div></header><script type="module">var e=document.querySelector(`.menu-toggle`),t=document.getElementById(`navigation`),n=()=>{e?.setAttribute(`aria-expanded`,`false`),t?.classList.remove(`is-open`)};e?.addEventListener(`click`,()=>{let n=e.getAttribute(`aria-expanded`)!==`true`;e.setAttribute(`aria-expanded`,String(n)),t?.classList.toggle(`is-open`,n)}),t?.querySelectorAll(`a`).forEach(e=>e.addEventListener(`click`,n)),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e?.getAttribute(`aria-expanded`)===`true`&&(n(),e.focus())});</script><main id="main"><div class="container article-page"><div class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/guides/">使用指南</a><span>/</span>历史测评</div><div class="article-grid"><article><span class="eyebrow">历史测评</span><h1>RackNerd 圣何塞历史测评</h1><div class="article-meta">2026-12-02 · 独立选购与使用指南</div><p class="article-lead">中午全国平均延迟189ms，晚高峰观察约220ms。这份RackNerd圣何塞历史测评结合2026年1月的单机性能、普通回程线路、异地测速与IP检测，说明哪些结果可供选购参考，以及哪些条件需要按实际使用重新验证。</p><div class="prose"><p>这份 RackNerd 圣何塞测评中，中午测试的全国平均延迟为189ms，晚高峰我观察到会升至约220ms。同一台机器到上海和香港的测速结果也相差很大，选购时值得核对自己所在地区和常用时段的连接表现。</p>
+<p>本文整理的是2026年1月的单台VPS测试，带日期的脚本输出显示为1月3日。性能跑分、国内延迟、回程与IP检测各自说明什么，会影响你怎样判断这台机器。</p>
+<p>这份记录提供历史参考，今天的使用表现仍需验证。</p>
+<h2 id="这次测的是哪台圣何塞vps">这次测的是哪台圣何塞VPS？</h2>
+<p>这次被测的是一台圣何塞VPS，系统识别到1个vCPU、约1GB内存和24.5GB磁盘，使用KVM虚拟化。下面列的是测试时的系统信息，便于你了解跑分是在什么配置下得到的。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>测试时识别的信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPU型号</td>
+<td>Intel Xeon E5-2680 v2 @ 2.80GHz</td>
+</tr>
+<tr>
+<td>vCPU</td>
+<td>1核</td>
+</tr>
+<tr>
+<td>内存</td>
+<td>bench显示961.7MB</td>
+</tr>
+<tr>
+<td>磁盘</td>
+<td>bench显示24.5GB</td>
+</tr>
+<tr>
+<td>系统</td>
+<td>Ubuntu 24.04 LTS</td>
+</tr>
+<tr>
+<td>虚拟化</td>
+<td>KVM</td>
+</tr>
+</tbody>
+</table>
+<p>这份记录没有对应的购买账单和套餐编号，因此这里用实际识别配置介绍被测机器，不把它对应到某个当前在售套餐。你去官网选购时，应重新核对套餐资源、年付金额与可选机房，不能只凭“1GB内存”就认作本文同款。</p>
+<aside class="offer-card offer-card-wide" data-offer-card="racknerd/home" aria-label="寻找适合你的小型服务器推荐信息">
+    <div class="offer-card-top"><span class="offer-label">按用途选择</span><span class="offer-brand">racknerd</span></div>
+    <div class="offer-card-main"><div class="offer-card-copy"><p class="offer-title">寻找适合你的小型服务器</p><p class="offer-description">先核对配置、预算与访问需求，再决定是否购买。</p></div></div>
+    <div class="offer-card-bottom"><div class="offer-conditions"><span>配置与费用以商家页面为准</span></div><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="offer-action">前往 RackNerd 官网选购<span aria-hidden="true">↗</span></a></div>
+    <p class="offer-affiliation">前往商家页面 · 含联盟推广链接</p>
+  </aside>
+<h2 id="这台机器的性能跑分怎么看">这台机器的性能跑分怎么看？</h2>
+<h3 id="cpu和内存跑分能说明什么">CPU和内存跑分能说明什么？</h3>
+<p>CPU测试使用sysbench 1.0.20，单线程运行60秒，结果为895.93 events/s。这个数字表示测试程序每秒完成的事件数，记录了这台机器当时执行该项运算的速度，单位与网站的每秒请求数不同。</p>
+<p>内存测试采用单线程、1KiB块的写入操作，运行约10秒，输出4261.14MiB/s。它反映的是这种测试方法下的数据写入速度。对实际部署来说，程序能否放进内存、运行中是否频繁使用交换空间，同样需要单独检查。</p>
+<p>跑分没有直接给出网站并发量或应用响应时间。网站请求还可能涉及数据库和磁盘，CPU分数相同也不意味着页面打开速度相同。这次没有记录WordPress等真实负载，不能直接换算成“能带多少用户”。</p>
+<h3 id="磁盘测试为什么差距这么大">磁盘测试为什么差距这么大？</h3>
+<p>磁盘记录里既有每秒十几MiB的结果，也有每秒几百MiB的结果。它们使用了不同的读写方法，直接挑最高值当作磁盘速度，会漏掉实际使用中很重要的条件。</p>
+<table>
+<thead>
+<tr>
+<th>测试方法</th>
+<th>读取结果</th>
+<th>写入结果</th>
+<th>需要一起看的条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fio 4KiB随机混合读写</td>
+<td>12.4MiB/s，3167 IOPS</td>
+<td>12.3MiB/s，3160 IOPS</td>
+<td>60秒，单任务，队列深度1，未设置direct=1</td>
+</tr>
+<tr>
+<td>fio 1MiB顺序混合读写</td>
+<td>654MiB/s</td>
+<td>730MiB/s</td>
+<td>设置direct=1，512MiB测试文件，实际仅运行370ms</td>
+</tr>
+</tbody>
+</table>
+<p>随机测试每次处理4KiB小块，IOPS表示每秒完成的读写操作数，与大块顺序传输考察的事情不同。这次未设置<code>direct=1</code>，会受到系统缓存影响，写入数字不能直接视为数据持久写入磁盘的速度。</p>
+<p>顺序测试虽然设置了直接I/O，但只运行了370ms，时间不足一秒，不能证明持续传输也能保持同样速度。bench三轮I/O平均575.3MB/s，也应按其脚本方法理解，不能与fio随机结果当作同一指标比较。</p>
+<p>如果你要运行数据库或频繁读写的小文件服务，重点应放在对应负载下的响应和波动；如果要接收大文件，则应观察持续传输。本文保留这些跑分供你了解测试表现，没有据此判断实际应用负载已经验证通过。</p>
+<h2 id="国内访问延迟有多高">国内访问延迟有多高？</h2>
+<p>中午国内Ping统计的全国平均延迟为189ms，电信、联通和移动的平均值并不相同。各运营商当次结果如下，后面的原始截图可以同时对照各地区统计。</p>
+<table>
+<thead>
+<tr>
+<th>节点范围</th>
+<th>当次平均延迟</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全部节点</td>
+<td>189ms</td>
+</tr>
+<tr>
+<td>中国电信</td>
+<td>162ms</td>
+</tr>
+<tr>
+<td>中国联通</td>
+<td>187ms</td>
+</tr>
+<tr>
+<td>中国移动</td>
+<td>226ms</td>
+</tr>
+</tbody>
+</table>
+<p>当时电信平均值低于联通和移动，但这只是这一轮参与测试节点的结果。你在某个城市使用某条宽带，走的路径和节点平均值不同；买机房时，自己所在地的测试通常比“全国平均多少”更贴近实际需求。</p>
+<p><img src="/images/guides/racknerd-san-jose-review/ping.png" alt="中午国内Ping测试截图，显示全国和各运营商节点延迟统计"></p>
+<p>晚高峰也是我特别留意的时段。</p>
+<p>我在原始记录中记下，晚高峰全国平均延迟会升至约220ms。这是使用中的观察，提醒你把晚上常用时段也纳入判断。它与中午截图并非同节点、同条件的多轮对照，不能据此算出固定涨幅。</p>
+<p>对SSH管理来说，较高延迟会增加输入和响应之间的等待。项目若主要给其他地区的访客使用，还需要看访客到服务器的连接和应用处理时间。国内管理连接的快慢，不能代替所有访客的访问表现。</p>
+<h2 id="回程线路和下载速度怎么样">回程线路和下载速度怎么样？</h2>
+<p>回程脚本对北京、上海、广州和成都的三网目标进行了识别。当次输出中，电信为163、联通为4837、移动为CMI，均标记为普通线路。就这组记录而言，没有依据把它介绍成CN2 GIA等优化线路。</p>
+<p><img src="/images/guides/racknerd-san-jose-review/backtrace.png" alt="2026年1月3日三网回程脚本截图，四城目标均识别为普通线路"></p>
+<p>这张图给出的是到指定目标的线路分类，没有展开每一跳的完整路由。它可以帮助理解这次样本的回程类型，但若要判断自己的城市是否绕路、哪个时段变慢，还需要对应方向的路由与实际连接记录。</p>
+<p>bench测得各端点速度差异明显。表里上传是VPS向端点发送数据，下载是VPS从端点接收数据；“上海下载”不等于上海的访问者从VPS下载文件。比较传输速度前，需要先分清这个方向。</p>
+<table>
+<thead>
+<tr>
+<th>测试端点</th>
+<th>VPS上传</th>
+<th>VPS下载</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speedtest.net</td>
+<td>847.25Mbps</td>
+<td>877.38Mbps</td>
+</tr>
+<tr>
+<td>上海</td>
+<td>400.34Mbps</td>
+<td>468.44Mbps</td>
+</tr>
+<tr>
+<td>香港</td>
+<td>4.70Mbps</td>
+<td>2.89Mbps</td>
+</tr>
+<tr>
+<td>东京</td>
+<td>563.93Mbps</td>
+<td>817.18Mbps</td>
+</tr>
+</tbody>
+</table>
+<p>Speedtest端点接近千兆，香港端点却低得多，同一台VPS连接不同端点的结果可以差很多。单轮结果还受端点和当时网络状态影响，不能据此认定香港固定限速，或国内普遍能跑千兆。</p>
+<p><img src="/images/guides/racknerd-san-jose-review/bench.png" alt="bench原始截图，包含系统配置、I/O与多地点上传下载测速结果"></p>
+<p>延迟、吞吐和丢包需要分别看。Ping帮助观察往返等待，大文件传输更关心持续速度，交互卡顿还可能涉及丢包。一个数字好看不能替代另外两项，应在常用访问方向上分别验证。</p>
+<h2 id="这个ip的检测结果怎么样">这个IP的检测结果怎么样？</h2>
+<p>IP报告中的使用类型被多个数据库标为机房。报告还显示“原生IP”，但这个标签与住宅宽带IP不是一回事；判断服务能否正常使用，也不能只看这一项名称。</p>
+<p>风险数据库的意见并不一致：有的给出低风险，有的给出中风险或高风险。黑名单检查中，439个有效数据库有411个正常、23个已标记、5个列入黑名单，因此这份结果也不适合概括成“完全纯净、没有记录”。</p>
+<p>服务检测同样需要按具体项目看。下面保留几项当时的脚本输出，表中的“通过”只代表该检测报告的结果。</p>
+<table>
+<thead>
+<tr>
+<th>检测项目</th>
+<th>当时脚本返回的结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Netflix</td>
+<td>通过，地区为美国</td>
+</tr>
+<tr>
+<td>YouTube Premium</td>
+<td>通过，地区为美国</td>
+</tr>
+<tr>
+<td>Amazon Prime Video</td>
+<td>通过，地区为美国</td>
+</tr>
+<tr>
+<td>Disney+</td>
+<td>未通过，提示IP被屏蔽</td>
+</tr>
+<tr>
+<td>Spotify注册</td>
+<td>未通过</td>
+</tr>
+</tbody>
+</table>
+<p>同一个IP上，各项目的结果不同，不能用一个总的“解锁好”代替具体需求。关心某项服务时，需要了解其使用条件，并在实际账号和连接环境中确认；这份脚本没有记录长期登录、播放或持续可用性。</p>
+<h2 id="这份历史测评可供选购参考">这份历史测评可供选购参考</h2>
+<p>这台样本记录了普通回程线路下的一次表现，国内延迟随运营商和时段变化，测速也随端点变化。如果你主要从大陆操作服务器，选购前尤其值得确认所在地在晚上常用时段的连接表现。</p>
+<p>若你需要大陆低延迟交互，这份结果还不足以让你直接下单；可以先验证本地连接是否能接受。网络符合要求，再按应用需要比较当前内存、磁盘和预算；官网入口可查看现售条件，本文历史配置仅供参考。</p>
+<aside class="offer-card offer-card-wide" data-offer-card="racknerd/home" aria-label="寻找适合你的小型服务器推荐信息">
+    <div class="offer-card-top"><span class="offer-label">按用途选择</span><span class="offer-brand">racknerd</span></div>
+    <div class="offer-card-main"><div class="offer-card-copy"><p class="offer-title">寻找适合你的小型服务器</p><p class="offer-description">先核对配置、预算与访问需求，再决定是否购买。</p></div></div>
+    <div class="offer-card-bottom"><div class="offer-conditions"><span>配置与费用以商家页面为准</span></div><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="offer-action">前往 RackNerd 官网选购<span aria-hidden="true">↗</span></a></div>
+    <p class="offer-affiliation">前往商家页面 · 含联盟推广链接</p>
+  </aside>
+<h2 id="常见问题">常见问题</h2>
+<h3 id="脚本显示santa-clara为什么叫圣何塞测评">脚本显示Santa Clara，为什么叫圣何塞测评？</h3>
+<p>圣何塞是这份测试材料采用的机房称谓，脚本里的Santa Clara是它返回的地理标签。两种信息的来源不同，本文同时保留，便于你对照原始截图。</p>
+<p>IP地理数据库返回的城市不能单独证明服务器所在的具体机房地址，也不足以认定商家的机房标注错误。购买时应核对订单中的机房选项，不要只凭测速脚本的城市名称判断买到了哪里。</p>
+<h3 id="ipv6-offline说明racknerd不支持ipv6吗">IPv6 Offline说明RackNerd不支持IPv6吗？</h3>
+<p>bench中的IPv6 Offline表示这台样本在当次检测中没有显示IPv6在线。它没有给出所有套餐的IPv6政策，也没有展示这台机器的完整网络配置。</p>
+<p>因此，这一行不能用来推导商家整体是否支持IPv6。如果你的应用必须使用IPv6，应在下单前确认所选套餐的支持条件，再检查开通后的实际配置与连通性。</p>
+<h3 id="ping百度没丢包能说明国内访问稳定吗">Ping百度没丢包，能说明国内访问稳定吗？</h3>
+<p>原始记录里另有从VPS向当时百度解析目标发送4个Ping包的测试，平均延迟为241.164ms，4个包都收到回复。它描述的是服务器到那个目标的当次连接。</p>
+<p>大陆用户访问VPS的方向、目标和时段都与它不同，而且4个包的样本很短。判断长期稳定性，需要在自己实际使用的方向上持续观察，不能用这4次成功回复代替晚高峰丢包记录。</p>
+<h3 id="约1gb内存为什么只显示9617mb">约1GB内存为什么只显示961.7MB？</h3>
+<p>本文的961.7MB来自bench对系统内存的识别，与商品页上的标称容量属于不同信息。系统可见内存还涉及计量口径与系统保留，单看这个显示值不能直接认定商家少给了内存。</p>
+<p>这份记录没有提供足以核对每一部分差额的资料，因此不把差值归因到某一个具体项目。选购时先看套餐标称资源，部署后则按系统实际可用内存安排服务，避免把应用需求刚好压在容量边缘。</p>
+<h3 id="245gb磁盘就是现在的某款套餐吗">24.5GB磁盘就是现在的某款套餐吗？</h3>
+<p>24.5GB是测试脚本看到的磁盘容量，不能单独确定这台机器来自哪个活动、买了什么价格。不同商品可能有相似的资源配置，容量本身不是唯一的商品标识。</p>
+<p>要对应到具体套餐，需要账单、商品编号或其他能确认身份的信息。本文没有把历史机器绑定到当前某款商品，两个官网入口都用于查看当前选项，选购时请重新核对磁盘和其他资源。</p>
+<h3 id="接近千兆就是每秒一千兆字节吗">接近千兆就是每秒一千兆字节吗？</h3>
+<p>测速里的Mbps表示每秒百万比特，而常见文件下载界面使用的MB/s表示每秒百万字节。按1字节等于8比特换算，1000Mbps在不计额外开销时约为125MB/s。</p>
+<p>这只是单位换算，不是这台VPS的文件下载保证。实际速度还取决于传输方向、对端连接、协议开销和读写能力，应用里的下载结果也不应与脚本数字直接画等号。</p>
+<h3 id="能直接拿cpu分数与其他测评比吗">能直接拿CPU分数与其他测评比吗？</h3>
+<p>先确认对方使用的sysbench版本、线程数、运行参数和计分方式。本文的895.93 events/s来自1.0.20版本的单线程CPU测试，只有测试条件接近时，这个数字才更适合放在一起参考。</p>
+<p>即使参数一致，不同测试时刻的机器负载仍可能影响结果。想比较某个实际应用，应进一步看该应用的任务完成时间或响应表现，不能只按一个CPU分数决定整台VPS的使用体验。</p>
+<h3 id="测试能解锁自己的账号就一定能用吗">测试能解锁，自己的账号就一定能用吗？</h3>
+<p>脚本通过表示它的检测请求得到了对应结果，没有同时证明你的账号能够登录、拥有播放资格或能持续正常使用。账号条件、服务规则和连接环境也会影响实际结果。</p>
+<p>历史结果还存在时间差：测试时能用，不代表后来始终相同。不要为了某项服务只凭一张解锁截图购买长期套餐，应遵守该服务的使用条件，并以实际使用验证为准。</p></div><p class="disclosure-note">本站是独立指南，商家入口包含联盟推广链接；符合商家归因条件的购买可能为本站带来佣金。<a href="/disclosure/">了解推荐与资料说明</a></p></article><aside class="article-toc" aria-label="文章目录"><strong>这篇指南</strong><a href="#这次测的是哪台圣何塞vps">这次测的是哪台圣何塞VPS？</a><a href="#这台机器的性能跑分怎么看">这台机器的性能跑分怎么看？</a><a href="#国内访问延迟有多高">国内访问延迟有多高？</a><a href="#回程线路和下载速度怎么样">回程线路和下载速度怎么样？</a><a href="#这个ip的检测结果怎么样">这个IP的检测结果怎么样？</a><a href="#这份历史测评可供选购参考">这份历史测评可供选购参考</a><a href="#常见问题">常见问题</a></aside></div></div></main><footer class="site-footer"><div class="container footer-top"><div><a class="footer-brand" href="/">RackNerd 指南<span class="tiny-label">独立指南</span></a><p>把配置、条件与取舍讲清楚。<br>帮助你选择，也帮助你真正用起来。</p></div><nav aria-label="页脚导航"><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home">RackNerd 官方网站</a><a href="/about/">关于本站</a><a href="/disclosure/">联盟关系说明</a><a href="/privacy/">隐私说明</a></nav></div><div class="container footer-bottom"><span>© 2026 RackNerd 指南</span><span>本站与 RackNerd 官方无隶属关系。</span></div></footer></body></html>

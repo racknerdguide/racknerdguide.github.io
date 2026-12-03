@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RackNerd客户中心使用介绍：服务、账单与续费 | RackNerd 指南</title><meta name="description" content="买好VPS后，可以在RackNerd客户中心分别查看服务续费信息和账单状态。结合两张后台截图，说明金额、年付周期与到期日期怎么看，并区分未付账单、账户余额和服务状态。"><meta name="keywords" content="RackNerd 客户中心, RackNerd 账单, RackNerd 续费"><meta name="robots" content="index, follow"><link rel="canonical" href="https://racknerdguide.github.io/guides/racknerd-billing-renewal/"><meta name="theme-color" content="#245de8"><meta property="og:title" content="RackNerd客户中心使用介绍：服务、账单与续费 | RackNerd 指南"><meta property="og:description" content="买好VPS后，可以在RackNerd客户中心分别查看服务续费信息和账单状态。结合两张后台截图，说明金额、年付周期与到期日期怎么看，并区分未付账单、账户余额和服务状态。"><meta property="og:type" content="article"><meta property="og:site_name" content="RackNerd 指南"><meta property="og:locale" content="zh_CN"><meta property="og:url" content="https://racknerdguide.github.io/guides/racknerd-billing-renewal/"><meta property="article:modified_time" content="2026-12-02T00:00:00Z"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="RackNerd客户中心使用介绍：服务、账单与续费 | RackNerd 指南"><meta name="twitter:description" content="买好VPS后，可以在RackNerd客户中心分别查看服务续费信息和账单状态。结合两张后台截图，说明金额、年付周期与到期日期怎么看，并区分未付账单、账户余额和服务状态。"><link rel="stylesheet" href="/_astro/BaseLayout.DpHIZmbB.css"></head><body><a class="skip-link" href="#main">跳到主要内容</a><header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="RackNerd 指南首页"><span class="brand-mark" aria-hidden="true">R<span></span></span><span>RackNerd 指南<small>独立选购与使用指南</small></span></a><nav id="navigation" aria-label="主导航"><a href="/#why-racknerd">了解 RackNerd</a><a href="/plans/">套餐选购</a><a href="/guides/">使用指南</a><a class="nav-about" href="/about/">关于本站</a></nav><div class="header-actions"><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="button button-primary header-cta" aria-label="前往 RackNerd 官网（联盟链接）"><span class="cta-label-full">前往 RackNerd 官网</span><span class="cta-label-short">前往官网</span></a><button class="menu-toggle" aria-label="导航菜单" aria-controls="navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button></div></div></header><script type="module">var e=document.querySelector(`.menu-toggle`),t=document.getElementById(`navigation`),n=()=>{e?.setAttribute(`aria-expanded`,`false`),t?.classList.remove(`is-open`)};e?.addEventListener(`click`,()=>{let n=e.getAttribute(`aria-expanded`)!==`true`;e.setAttribute(`aria-expanded`,String(n)),t?.classList.toggle(`is-open`,n)}),t?.querySelectorAll(`a`).forEach(e=>e.addEventListener(`click`,n)),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e?.getAttribute(`aria-expanded`)===`true`&&(n(),e.focus())});</script><main id="main"><div class="container article-page"><div class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/guides/">使用指南</a><span>/</span>维护与排错</div><div class="article-grid"><article><span class="eyebrow">维护与排错</span><h1>RackNerd客户中心使用介绍：服务、账单与续费</h1><div class="article-meta">2026-12-02 · 独立选购与使用指南</div><p class="article-lead">买好VPS后，可以在RackNerd客户中心分别查看服务续费信息和账单状态。结合两张后台截图，说明金额、年付周期与到期日期怎么看，并区分未付账单、账户余额和服务状态。</p><div class="prose"><p>买好VPS后，在RackNerd客户中心的My Services中打开对应服务，可以查看续费金额、计费周期和下次到期日期。</p>
+<p>要查看账单总额和付款状态，则打开Billing → My Invoices。服务详情和账单列表提供的信息各有侧重，核对续费时可以结合这两个页面一起看。</p>
+<aside class="offer-card offer-card-wide" data-offer-card="racknerd/home" aria-label="寻找适合你的小型服务器推荐信息">
+    <div class="offer-card-top"><span class="offer-label">按用途选择</span><span class="offer-brand">racknerd</span></div>
+    <div class="offer-card-main"><div class="offer-card-copy"><p class="offer-title">寻找适合你的小型服务器</p><p class="offer-description">先核对配置、预算与访问需求，再决定是否购买。</p></div></div>
+    <div class="offer-card-bottom"><div class="offer-conditions"><span>配置与费用以商家页面为准</span></div><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="offer-action">前往 RackNerd 官网<span aria-hidden="true">↗</span></a></div>
+    <p class="offer-affiliation">前往商家页面 · 含联盟推广链接</p>
+  </aside>
+<h2 id="在客户中心找到自己的vps">在客户中心找到自己的VPS</h2>
+<p>登录客户中心后，进入My Services（我的服务），再打开要查看的VPS。示例中的服务名称是1 GB KVM VPS (Black Friday 2025)，下方绿色的ACTIVE表示服务处于有效状态；它本身不代表服务器里的应用或网络访问一定正常。</p>
+<p>客户中心主要用于查看服务和账单。重启、重装系统等服务器操作由ctrl面板承担，具体入口与功能见<a href="/guides/racknerd-ctrl-panel/">RackNerd ctrl面板使用指南</a>。</p>
+<p>服务详情左侧的Actions中，还能看到下面几个入口，位置可对照下一节的截图：</p>
+<ul>
+<li>Generate Renewal Invoice：生成续费账单。</li>
+<li>Change IP：更换IP。</li>
+<li>Request Cancellation：申请取消服务。</li>
+</ul>
+<p>页面中部也有红色的Request Cancellation按钮，底部则有Server Information（服务器信息）和Configurable Options（可配置选项）标签。日常查看续费时，先看右侧的金额、周期与日期即可。</p>
+<h2 id="查看续费金额和下次到期时间">查看续费金额和下次到期时间</h2>
+<p>服务详情把金额和计费周期分开显示，需要放在一起看。示例中Recurring Amount为$10.60 USD，Billing Cycle为Annually，也就是这项服务显示的周期性费用为10.60美元，计费周期为一年。</p>
+<p><img src="/images/guides/racknerd-billing-renewal/service-details-user-provided.png" alt="RackNerd的1GB黑五2025历史服务详情，右侧显示续费金额、年付周期和下次到期日期"></p>
+<p>图中是1GB Black Friday 2025历史服务示例，10.60美元不是当前推荐套餐的统一报价。查看自己的VPS时，以对应服务显示的信息为准。</p>
+<p>右侧四个主要字段可以这样对照，尤其要分清注册日期和下一次到期日期：</p>
+<table>
+<thead>
+<tr>
+<th>页面字段</th>
+<th>中文含义</th>
+<th>查看重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recurring Amount</td>
+<td>周期性费用</td>
+<td>与计费周期一起看</td>
+</tr>
+<tr>
+<td>Billing Cycle</td>
+<td>计费周期</td>
+<td>Annually表示按年计费</td>
+</tr>
+<tr>
+<td>Registration Date</td>
+<td>注册日期</td>
+<td>服务登记的日期</td>
+</tr>
+<tr>
+<td>Next Due Date</td>
+<td>下次到期日期</td>
+<td>查看下一次到期时间</td>
+</tr>
+</tbody>
+</table>
+<p>截图中的Registration Date为01/02/2026，Next Due Date为01/02/2027。关心下一次什么时候到期，应查看Next Due Date；这里保留页面原有日期写法，查看自己的页面时也要留意它采用的月日顺序。</p>
+<p>右侧还有Payment Method（付款方式），本例显示Credit Card，即信用卡。这个字段说明服务所显示的付款方式，不能仅凭它判断自动扣款是否已经开启，具体区别见文末常见问题。</p>
+<h2 id="在账单列表中查看金额和付款状态">在账单列表中查看金额和付款状态</h2>
+<p>要查看账单，打开顶部Billing菜单，再选择My Invoices。列表中的Invoice #是账单编号，Invoice Date是开单日期，Due Date是账单到期日期，Total是总额，Status则表示这笔账单当前的状态。</p>
+<p><img src="/images/guides/racknerd-billing-renewal/invoice-list-user-provided.png" alt="RackNerd客户中心Billing菜单与账单列表，侧栏显示一笔10.60美元未付账单"></p>
+<p>截图里有四笔账单，其中一笔10.60美元的状态为Unpaid，另有两笔Paid和一笔Cancelled。这三个状态分别表示：</p>
+<ul>
+<li>Unpaid：未支付。</li>
+<li>Paid：已支付。</li>
+<li>Cancelled：账单已取消。</li>
+</ul>
+<p>Unpaid只说明账单尚未支付。要判断是否已经逾期，还需要看同一行的Due Date，不能只凭红色的状态文字下结论。截图中的编号和日期已遮挡，这里主要用来辨认栏目与状态。</p>
+<p>左侧的1 Invoices Due汇总显示有一笔未付账单，总计10.60美元；上方Available Credit显示的0美元则是账户可用余额。这两处说的是不同的金额，核对待付费用时，应查看账单总额与未付汇总。</p>
+<p>Pay All是合并付款入口，Add Funds是充值入口；Billing菜单里还可以看到Payment Methods（付款方式管理）。RackNerd支持支付宝、信用卡、USDT，实际付款时以页面提供的选项为准，你可以据此选择适合自己的方式。</p>
+<h2 id="续费前核对对应服务和账单">续费前核对对应服务和账单</h2>
+<p>查看自己的VPS时，先从服务名称确认对象，再把Recurring Amount、Billing Cycle和Next Due Date一起核对。这样能弄清页面显示的是多少费用、按什么周期计费，以及下一次何时到期。</p>
+<p>接着到My Invoices查看相关账单的总额、到期日期和付款状态。列表里金额相同的账单，也不能只凭金额判断属于同一项服务；本文截图中的10.60美元仅作字段示例，实际核对应围绕你自己的服务和账单进行。</p>
+<aside class="offer-card offer-card-wide" data-offer-card="racknerd/home" aria-label="寻找适合你的小型服务器推荐信息">
+    <div class="offer-card-top"><span class="offer-label">按用途选择</span><span class="offer-brand">racknerd</span></div>
+    <div class="offer-card-main"><div class="offer-card-copy"><p class="offer-title">寻找适合你的小型服务器</p><p class="offer-description">先核对配置、预算与访问需求，再决定是否购买。</p></div></div>
+    <div class="offer-card-bottom"><div class="offer-conditions"><span>配置与费用以商家页面为准</span></div><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home" class="offer-action">前往 RackNerd 官网<span aria-hidden="true">↗</span></a></div>
+    <p class="offer-affiliation">前往商家页面 · 含联盟推广链接</p>
+  </aside>
+<h2 id="常见问题">常见问题</h2>
+<h3 id="payment-method显示信用卡会自动扣款吗">Payment Method显示信用卡，会自动扣款吗？</h3>
+<p>仅凭Credit Card这个字段，不能判断是否会自动扣款。它显示的是服务的付款方式，与自动付款授权是否有效是不同的信息。</p>
+<p>如果你关心到期时是否会自动付款，还需要查看自己账户中的相关设置和授权情况。不要把服务详情里的这个字段当作已经续费成功的提示。</p>
+<h3 id="账单显示cancelledvps也被取消了吗">账单显示Cancelled，VPS也被取消了吗？</h3>
+<p>Cancelled出现在账单列表里，表示这笔账单已取消；VPS是否仍有效，应查看对应服务的状态。判断时先分清自己看到的是哪一个页面、哪一种状态。</p>
+<p>服务详情另有Request Cancellation申请入口。不能仅凭一笔账单显示Cancelled，就认定服务已终止，也不能据此判断款项已经退回。</p>
+<h3 id="账户余额为零需要先充值才能付款吗">账户余额为零，需要先充值才能付款吗？</h3>
+<p>Available Credit为零，表示当前显示的可用余额为零。账单列表仍会单独展示未付金额，余额与待付账单需要分开看。</p>
+<p>页面上的Add Funds是充值入口，不能据此把充值当作支付账单的必经步骤。处理具体账单时，应按实际付款页面提供的方式操作。</p>
+<h3 id="为什么我的续费金额和截图不同">为什么我的续费金额和截图不同？</h3>
+<p>截图展示的是1GB Black Friday 2025历史服务，10.60美元对应这项示例服务的周期性费用。它不是所有RackNerd VPS的统一续费金额。</p>
+<p>你购买的套餐和计费周期可能与示例不同。核对时看自己服务中的金额、周期与对应账单，不要直接用截图价格替代自己的续费信息。</p></div><p class="disclosure-note">本站是独立指南，商家入口包含联盟推广链接；符合商家归因条件的购买可能为本站带来佣金。<a href="/disclosure/">了解推荐与资料说明</a></p></article><aside class="article-toc" aria-label="文章目录"><strong>这篇指南</strong><a href="#在客户中心找到自己的vps">在客户中心找到自己的VPS</a><a href="#查看续费金额和下次到期时间">查看续费金额和下次到期时间</a><a href="#在账单列表中查看金额和付款状态">在账单列表中查看金额和付款状态</a><a href="#续费前核对对应服务和账单">续费前核对对应服务和账单</a><a href="#常见问题">常见问题</a></aside></div></div></main><footer class="site-footer"><div class="container footer-top"><div><a class="footer-brand" href="/">RackNerd 指南<span class="tiny-label">独立指南</span></a><p>把配置、条件与取舍讲清楚。<br>帮助你选择，也帮助你真正用起来。</p></div><nav aria-label="页脚导航"><a href="https://my.racknerd.com/aff.php?aff=22704" rel="sponsored noopener" data-affiliate-merchant="racknerd" data-affiliate-target="home">RackNerd 官方网站</a><a href="/about/">关于本站</a><a href="/disclosure/">联盟关系说明</a><a href="/privacy/">隐私说明</a></nav></div><div class="container footer-bottom"><span>© 2026 RackNerd 指南</span><span>本站与 RackNerd 官方无隶属关系。</span></div></footer></body></html>
