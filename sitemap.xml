@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://racknerdguide.github.io/about/</loc></url>
+  <url><loc>https://racknerdguide.github.io/blog/frp-server-choice/</loc></url>
+  <url><loc>https://racknerdguide.github.io/blog/</loc></url>
+  <url><loc>https://racknerdguide.github.io/blog/linux-learning-vps/</loc></url>
+  <url><loc>https://racknerdguide.github.io/blog/n8n-hosting-choice/</loc></url>
+  <url><loc>https://racknerdguide.github.io/blog/website-monitoring-choice/</loc></url>
+  <url><loc>https://racknerdguide.github.io/blog/wordpress-blog-server/</loc></url>
   <url><loc>https://racknerdguide.github.io/disclosure/</loc></url>
   <url><loc>https://racknerdguide.github.io/guides/</loc></url>
   <url><loc>https://racknerdguide.github.io/guides/racknerd-backup-restore/</loc></url>
